@@ -1,5 +1,4 @@
-# Placeholder for TestRail publishing. In a real project, you'd
-# authenticate and push results by case_id. This keeps the skeleton small.
+# Placeholder for TestRail publishing.
 import pytest
 
 def testrail(case_id: int):

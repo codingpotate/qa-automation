@@ -28,46 +28,7 @@ pip install -r requirements.txt
 pytest -q
 ```
 
-## Project layout
-
-```
-QA_repo/
-  - QA/
-    - .github/
-      - workflows/
-    - .pytest_cache/
-      - v/
-      - .gitignore
-      - CACHEDIR.TAG
-      - README.md
-    - .venv/
-      - Include/
-      - Lib/
-      - Scripts/
-      - .gitignore
-      - pyvenv.cfg
-    - reports/
-      - report.html
-    - src/
-      - pages/
-      - utils/
-    - tests/
-      - __pycache__/
-      - conftest.py
-      - test_inventory.py
-      - test_login.py
-    - config.yaml
-    - pyproject.toml
-    - pytest.ini
-    - README.md
-    - requirements.txt
-```
-
-## Notes for reviewers
-
-- Commit messages describe *why* a change was made.
-- No AI-generated code/comments were used; code was written and edited by me.
-- Secrets (.env, keys) are not tracked — see `.gitignore`.
+Secrets (.env, keys) are not tracked — see `.gitignore`.
 
 ## License
 
